@@ -110,15 +110,15 @@ auto-rehash
 mycli 是一个给 MySQL / MariaDB 用的增强型命令行客户端
 相比自带的 mysql，mycli 提供了以下额外功能：
 
-- ✅ 自动补全（库名 / 表名 / 字段名 / 关键字）
+- 自动补全（库名 / 表名 / 字段名 / 关键字）
 
-- 🎨 语法高亮
+- 语法高亮
 
-- 🧠 历史记录（↑↓可查）
+- 历史记录（↑↓可查）
 
-- 🧪 结果表格美化
+- 结果表格美化
 
-- ⚡ 对 MySQL / MariaDB 完全兼容
+- 对 MySQL / MariaDB 完全兼容
 
 ### MyCli安装
 
@@ -167,9 +167,4 @@ Thanks to the contributor - Martijn Engler
 MariaDB root@(none):(none)>
 ```
 
-## MySQL使用
 
-```bash
-# 显示所有数据库
-show databases;
-```
